@@ -1,0 +1,94 @@
+/* src/components/AppStore/index.css */
+.app-store-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh; /* Ensure it takes full viewport height */
+  background: linear-gradient(
+    to bottom,
+    #fff1eb,
+    #ace0f9
+  ); /* Gradient background */
+  font-family: 'Bree Serif', sans-serif; /* Apply font-family globally */
+}
+
+.main-heading {
+  color: #1e293b; /* Dark text color */
+  font-size: 36px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff; /* White background for search bar */
+  border-radius: 8px; /* Rounded corners */
+  padding: 8px 15px;
+  margin-bottom: 30px;
+  width: 90%; /* Responsive width */
+  max-width: 400px; /* Max width for larger screens */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  flex-grow: 1; /* Allows input to take available space */
+  font-size: 16px;
+  color: #1e293b;
+  padding: 5px;
+}
+
+.search-input::placeholder {
+  color: #7b8794; /* Placeholder text color */
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+}
+
+.tabs-list-container {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin-bottom: 30px;
+  flex-wrap: wrap; /* Allow tabs to wrap on smaller screens */
+}
+
+.apps-list-container {
+  display: flex;
+  flex-wrap: wrap; /* Allow apps to wrap into multiple rows */
+  justify-content: center;
+  padding: 0;
+  width: 100%; /* Take full width */
+  max-width: 900px; /* Max width for app grid */
+}
+
+/* Responsive adjustments */
+@media (min-width: 576px) {
+  .main-heading {
+    font-size: 42px;
+  }
+  .search-input-container {
+    width: 80%;
+  }
+}
+
+@media (min-width: 768px) {
+  .main-heading {
+    font-size: 48px;
+  }
+  .search-input-container {
+    width: 60%;
+  }
+}
+
+@media (min-width: 992px) {
+  .search-input-container {
+    width: 50%;
+  }
+}

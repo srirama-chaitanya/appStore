@@ -1,0 +1,61 @@
+/* src/components/AppItem/index.css */
+.app-item {
+  list-style: none; /* Remove bullet points */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff; /* White background for app card */
+  border-radius: 12px; /* Rounded corners */
+  padding: 15px;
+  margin: 10px; /* Space around each app card */
+  width: 120px; /* Fixed width for consistency */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  transition: transform 0.2s ease-in-out; /* Smooth hover effect */
+}
+
+.app-item:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+}
+
+.app-image {
+  width: 70px; /* Size of the app icon */
+  height: 70px;
+  margin-bottom: 10px;
+}
+
+.app-name {
+  font-family: 'Bree Serif', sans-serif; /* Apply font-family */
+  font-size: 14px;
+  color: #1e293b; /* Dark text color */
+  text-align: center;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (min-width: 576px) {
+  .app-item {
+    width: 140px;
+    padding: 20px;
+  }
+  .app-image {
+    width: 80px;
+    height: 80px;
+  }
+  .app-name {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .app-item {
+    width: 160px;
+    padding: 25px;
+  }
+  .app-image {
+    width: 90px;
+    height: 90px;
+  }
+  .app-name {
+    font-size: 18px;
+  }
+}

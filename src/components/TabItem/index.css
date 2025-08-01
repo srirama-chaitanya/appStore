@@ -1,0 +1,35 @@
+/* Write your CSS here */
+/* src/components/TabItem/index.css */
+.tab-item {
+  list-style: none; /* Remove bullet points from list items */
+  margin: 0 10px; /* Space between tabs */
+}
+
+.tab-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: 'Bree Serif', sans-serif; /* Apply font-family */
+  font-size: 16px;
+  color: #7b8794; /* Default tab text color */
+  padding: 8px 0;
+  outline: none;
+  transition: color 0.3s ease, border-bottom 0.3s ease; /* Smooth transition for hover/active */
+}
+
+.tab-button:hover {
+  color: #2563eb; /* Color on hover */
+}
+
+.active-tab {
+  color: #2563eb; /* Active tab text color */
+  border-bottom: 2px solid #2563eb; /* Underline for active tab */
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+  .tab-button {
+    font-size: 18px;
+    padding: 10px 0;
+  }
+}
